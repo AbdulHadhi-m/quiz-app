@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "category": "JavaScript",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": ["let", "var", "const", "static"],
+    "answer": "const",
+    "explanation": "const creates a block-scoped variable that cannot be reassigned."
+  },
+  {
+    "id": 2,
+    "category": "JavaScript",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which array method creates a new array with items that pass a test?",
+    "options": ["map", "filter", "reduce", "find"],
+    "answer": "filter",
+    "explanation": "filter returns only items that match the condition."
+  },
+  {
+    "id": 3,
+    "category": "JavaScript",
+    "difficulty": "medium",
+    "type": "boolean",
+    "question": "Promises in JavaScript can be pending, fulfilled, or rejected.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Those are the three promise states."
+  },
+  {
+    "id": 4,
+    "category": "JavaScript",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which method converts a JSON string into a JavaScript object?",
+    "options": ["JSON.parse()", "JSON.stringify()", "Object.parse()", "parse.JSON()"],
+    "answer": "JSON.parse()",
+    "explanation": "JSON.parse() converts JSON text into a JavaScript value."
+  },
+  {
+    "id": 5,
+    "category": "React",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which hook is used for local state in a function component?",
+    "options": ["useEffect", "useState", "useMemo", "useRef"],
+    "answer": "useState",
+    "explanation": "useState is the standard hook for local state."
+  },
+  {
+    "id": 6,
+    "category": "React",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "Props are read-only in React.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Props should not be mutated directly."
+  },
+  {
+    "id": 7,
+    "category": "React",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which hook memoizes a computed value?",
+    "options": ["useEffect", "useId", "useMemo", "useContext"],
+    "answer": "useMemo",
+    "explanation": "useMemo caches a computed result between renders."
+  },
+  {
+    "id": 8,
+    "category": "React",
+    "difficulty": "hard",
+    "type": "boolean",
+    "question": "Changing a ref value always re-renders the component.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "Updating a ref does not trigger re-render."
+  },
+  {
+    "id": 9,
+    "category": "HTML",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which tag creates a hyperlink?",
+    "options": ["<link>", "<a>", "<nav>", "<href>"],
+    "answer": "<a>",
+    "explanation": "The anchor tag is used for hyperlinks."
+  },
+  {
+    "id": 10,
+    "category": "HTML",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "The <section> tag is a semantic HTML element.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "section is semantic HTML."
+  },
+  {
+    "id": 11,
+    "category": "HTML",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which input type is best for email validation?",
+    "options": ["text", "mail", "email", "string"],
+    "answer": "email",
+    "explanation": "type='email' gives browser-level validation."
+  },
+  {
+    "id": 12,
+    "category": "HTML",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which attribute connects a label to an input?",
+    "options": ["for", "alt", "title", "name"],
+    "answer": "for",
+    "explanation": "label uses the for attribute to connect to input id."
+  },
+  {
+    "id": 13,
+    "category": "CSS",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which CSS property changes text color?",
+    "options": ["font-color", "text-color", "color", "foreground"],
+    "answer": "color",
+    "explanation": "color sets the text color."
+  },
+  {
+    "id": 14,
+    "category": "CSS",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "Padding adds space inside the border.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Padding is inner spacing."
+  },
+  {
+    "id": 15,
+    "category": "CSS",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which layout system is one-dimensional?",
+    "options": ["Grid", "Flexbox", "Float", "Table"],
+    "answer": "Flexbox",
+    "explanation": "Flexbox handles one-dimensional layouts."
+  },
+  {
+    "id": 16,
+    "category": "CSS",
+    "difficulty": "hard",
+    "type": "boolean",
+    "question": "z-index always works on statically positioned elements.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "Usually z-index works with positioned elements."
+  },
+  {
+    "id": 17,
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Venus", "Saturn"],
+    "answer": "Mars",
+    "explanation": "Mars is known as the Red Planet."
+  },
+  {
+    "id": 18,
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "The Pacific Ocean is the largest ocean on Earth.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "It is the largest ocean."
+  },
+  {
+    "id": 19,
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "What is the capital of Japan?",
+    "options": ["Osaka", "Tokyo", "Kyoto", "Seoul"],
+    "answer": "Tokyo",
+    "explanation": "Tokyo is the capital of Japan."
+  },
+  {
+    "id": 20,
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which gas do plants mainly absorb for photosynthesis?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Plants absorb carbon dioxide during photosynthesis."
+  },
+  {
+    "id": 21,
+    "category": "JavaScript",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which symbol is used for single-line comments in JavaScript?",
+    "options": ["<!-- -->", "//", "/* */", "#"],
+    "answer": "//",
+    "explanation": "Double slash is used for single-line comments."
+  },
+  {
+    "id": 22,
+    "category": "JavaScript",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "JavaScript is a case-sensitive language.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Variable and function names are case-sensitive in JavaScript."
+  },
+  {
+    "id": 23,
+    "category": "JavaScript",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which method joins all array elements into a string?",
+    "options": ["push()", "join()", "concat()", "slice()"],
+    "answer": "join()",
+    "explanation": "join() combines all array elements into a string."
+  },
+  {
+    "id": 24,
+    "category": "JavaScript",
+    "difficulty": "medium",
+    "type": "boolean",
+    "question": "NaN is equal to NaN in JavaScript.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "NaN is not equal to itself."
+  },
+  {
+    "id": 25,
+    "category": "JavaScript",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which keyword is used to handle errors in JavaScript?",
+    "options": ["catch", "throw", "try", "All of these"],
+    "answer": "All of these",
+    "explanation": "try, catch, and throw are all used in error handling."
+  },
+  {
+    "id": 26,
+    "category": "React",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "What is used to pass data from parent to child in React?",
+    "options": ["state", "props", "hooks", "refs"],
+    "answer": "props",
+    "explanation": "Props are used to pass data from parent to child."
+  },
+  {
+    "id": 27,
+    "category": "React",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "React components must return a single parent element.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Components should return one root element or a fragment."
+  },
+  {
+    "id": 28,
+    "category": "React",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which hook is used for side effects in React?",
+    "options": ["useMemo", "useEffect", "useState", "useRef"],
+    "answer": "useEffect",
+    "explanation": "useEffect is used for side effects like API calls and timers."
+  },
+  {
+    "id": 29,
+    "category": "React",
+    "difficulty": "medium",
+    "type": "boolean",
+    "question": "useState can only be used in class components.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "useState is used in function components."
+  },
+  {
+    "id": 30,
+    "category": "React",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which prop helps React identify list items uniquely?",
+    "options": ["index", "id", "key", "value"],
+    "answer": "key",
+    "explanation": "The key prop helps React track items efficiently."
+  },
+  {
+    "id": 31,
+    "category": "HTML",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which tag is used to display an image in HTML?",
+    "options": ["<image>", "<img>", "<src>", "<pic>"],
+    "answer": "<img>",
+    "explanation": "The img tag is used to display images."
+  },
+  {
+    "id": 32,
+    "category": "HTML",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "HTML stands for HyperText Markup Language.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "That is the full form of HTML."
+  },
+  {
+    "id": 33,
+    "category": "HTML",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which HTML element is used for the largest heading?",
+    "options": ["<heading>", "<h6>", "<head>", "<h1>"],
+    "answer": "<h1>",
+    "explanation": "h1 is the largest heading element."
+  },
+  {
+    "id": 34,
+    "category": "HTML",
+    "difficulty": "medium",
+    "type": "boolean",
+    "question": "The alt attribute is important for accessibility.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "alt text helps screen readers and improves accessibility."
+  },
+  {
+    "id": 35,
+    "category": "HTML",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which element is used to embed JavaScript in HTML?",
+    "options": ["<javascript>", "<js>", "<script>", "<code>"],
+    "answer": "<script>",
+    "explanation": "The script tag is used to include JavaScript."
+  },
+  {
+    "id": 36,
+    "category": "CSS",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which property changes the background color?",
+    "options": ["color", "background-color", "bgcolor", "background"],
+    "answer": "background-color",
+    "explanation": "background-color sets an element’s background color."
+  },
+  {
+    "id": 37,
+    "category": "CSS",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "CSS stands for Cascading Style Sheets.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "That is the full form of CSS."
+  },
+  {
+    "id": 38,
+    "category": "CSS",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which CSS property is used to make text bold?",
+    "options": ["font-size", "font-style", "font-weight", "text-transform"],
+    "answer": "font-weight",
+    "explanation": "font-weight controls the thickness of text."
+  },
+  {
+    "id": 39,
+    "category": "CSS",
+    "difficulty": "medium",
+    "type": "boolean",
+    "question": "Margin adds space outside the border.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "Margin is outer spacing."
+  },
+  {
+    "id": 40,
+    "category": "CSS",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which property is used to round element corners?",
+    "options": ["corner-radius", "border-radius", "radius", "round"],
+    "answer": "border-radius",
+    "explanation": "border-radius creates rounded corners."
+  },
+  {
+    "id": 41,
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "type": "multiple",
+    "question": "Which is the largest continent?",
+    "options": ["Africa", "Europe", "Asia", "Australia"],
+    "answer": "Asia",
+    "explanation": "Asia is the largest continent by area."
+  },
+  {
+    "id": 42,
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "type": "boolean",
+    "question": "The sun rises in the east.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "The Earth rotates west to east, so the sun appears to rise in the east."
+  },
+  {
+    "id": 43,
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "type": "multiple",
+    "question": "Which is the longest river in the world?",
+    "options": ["Amazon", "Nile", "Ganga", "Yangtze"],
+    "answer": "Nile",
+    "explanation": "The Nile is commonly recognized as the longest river."
+  },
+  {
+    "id": 44,
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "type": "boolean",
+    "question": "Water boils at 100°C at standard atmospheric pressure.",
+    "options": ["True", "False"],
+    "answer": "True",
+    "explanation": "At standard pressure, water boils at 100°C."
+  },
+  {
+    "id": 45,
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "type": "multiple",
+    "question": "Which scientist developed the theory of relativity?",
+    "options": ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Galileo"],
+    "answer": "Albert Einstein",
+    "explanation": "Albert Einstein developed the theory of relativity."
+  }
+]
